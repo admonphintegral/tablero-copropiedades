@@ -7,6 +7,7 @@ export const COPROPIEDADES = [
   "Conjunto Residencial Valderrobles 2",
   "Conjunto Residencial Villa Carlota PH",
   "California del Poblado",
+  "Edificio Cantabria",
 ];
 
 export const AREAS = [
